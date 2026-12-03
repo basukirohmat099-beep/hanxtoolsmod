@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "REYDEV TOOLS",
+  "short_name": "REYDEV",
+  "description": "REYDEV TOOLS — 109 utilitas web, dashboard status real-time, berita terkini, dan REYDEV AI bergaya manga doodle.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#FBF7EC",
+  "background_color": "#FBF7EC",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

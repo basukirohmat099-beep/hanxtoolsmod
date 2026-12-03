@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>REYDEV TOOLS — 109 Tools &amp; AI Suite</title>
+    <meta
+      name="description"
+      content="109 utilitas web, pemantauan waktu dan perangkat real-time, berita Indonesia terkini, dan REYDEV AI dengan model OpenAI, Anthropic, dan Google."
+    />
+    <meta name="author" content="REYDEV" />
+    <meta name="theme-color" content="#E8F2FF" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="REYDEV" />
+    <meta property="og:title" content="REYDEV TOOLS — 109 Tools &amp; AI Suite" />
+    <meta
+      property="og:description"
+      content="109 utilitas web, pemantauan waktu dan perangkat real-time, berita Indonesia terkini, dan REYDEV AI dengan model OpenAI, Anthropic, dan Google."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="/reydev/style.css?v=15" />
+  </head>
+  <body>
+
+    <!-- Soft Pastel Liquid Glass Canvas + 2 Slow Blobs -->
+    <div class="ambient-canvas" aria-hidden="true">
+      <div class="ambient-blob blob-one"></div>
+      <div class="ambient-blob blob-two"></div>
+    </div>
+
+    <div class="app-shell" id="app-shell">
+      <!-- Left Liquid Glass Sidebar -->
+      <aside class="sidebar glass-surface" id="sidebar" aria-label="Menu Navigasi">
+        <div class="sidebar-scroll">
+          <div class="sidebar-brand-row">
+            <button type="button" class="sidebar-brand-btn" id="sidebar-brand-btn">
+              <span class="brand-svg-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9" />
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                </svg>
+              </span>
+              <span class="sidebar-brand-name">REYDEV TOOLS</span>
+            </button>
+            <button type="button" class="circle-btn sidebar-close-mobile" id="sidebar-close-mobile" aria-label="Tutup menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="sidebar-search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="sidebar-search-input"
+              class="sidebar-search-input"
+              placeholder="Cari 109 fitur..."
+              autocomplete="off"
+            />
+          </div>
+
+          <nav class="sidebar-primary-nav" aria-label="Navigasi Utama">
+            <button type="button" class="sidebar-nav-pill active" data-nav="home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+              </svg>
+              <span>Beranda</span>
+            </button>
+            <button type="button" class="sidebar-nav-pill" data-nav="ai">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="8" width="16" height="12" rx="4" />
+                <path d="M12 4v4" />
+                <circle cx="9.5" cy="14" r="1" />
+                <circle cx="14.5" cy="14" r="1" />
+                <path d="M2 14h2M20 14h2" />
+              </svg>
+              <span>AI Chat</span>
+            </button>
+          </nav>
+
+          <div class="sidebar-group-label">PINTASAN FITUR</div>
+          <div class="sidebar-shortcut-list">
+            <button type="button" class="sidebar-row-btn" data-open-tool="komiku-reader">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+              <span>Komiku Reader</span>
+            </button>
+            <button type="button" class="sidebar-row-btn" data-open-tool="uploader-berkas">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 16l-4-4-4 4" />
+                <path d="M12 12v9" />
+                <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3" />
+              </svg>
+              <span>Uploader Berkas</span>
+            </button>
+          </div>
+
+          <div class="sidebar-group-label">KATEGORI (109 FITUR)</div>
+          <div class="sidebar-cat-list" id="sidebar-categories" role="list"></div>
+        </div>
+
+        <div class="sidebar-bottom-actions">
+          <button type="button" class="sidebar-ui-btn" id="open-ui-settings-btn">
+            <span class="sidebar-ui-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.82 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+              </svg>
+              <span>Pengaturan UI</span>
+            </span>
+            <span class="sidebar-ui-mode" id="sidebar-blur-label">Manga Tebal</span>
+          </button>
+          <button type="button" class="sidebar-theme-btn" id="toggle-theme-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span id="sidebar-theme-label">Ganti ke Mode Gelap</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="main-column" id="main-column">
+        <!-- Sticky Top Header (Home / Tools / Tool Workspace) -->
+        <header class="top-header" id="top-header">
+          <div class="header-left">
+            <button type="button" class="circle-btn" id="header-menu-btn" aria-label="Buka Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="7" x2="20" y2="7" />
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <line x1="4" y1="17" x2="20" y2="17" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" class="header-brand" id="header-brand-btn">
+            <span class="header-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+            </span>
+            <span class="header-brand-text">REYDEV TOOLS</span>
+          </button>
+
+          <div class="header-right">
+            <button type="button" class="circle-btn" id="header-settings-btn" aria-label="Pengaturan UI" title="Pengaturan UI">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.82 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <main class="main-content" id="main-content">
+          <!-- ===============================================================
+               1. HOME / DASHBOARD (STATUS ONLY, NO TOOLS, NO SEARCH)
+               =============================================================== -->
+          <section id="view-home" class="view-section active">
+            <!-- 1. Card Dashboard Utama -->
+            <div class="glass-card hero-status-card">
+              <div class="hero-wave-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 20 9 4 6 12 2 12" />
+                </svg>
+              </div>
+              <div class="hero-status-copy">
+                <h1 class="hero-status-title">Dashboard Utama REYDEV TOOLS</h1>
+                <p class="hero-status-desc">
+                  Pemantauan waktu real-time, status perangkat &amp; jaringan, serta breaking news Indonesia terkini.
+                </p>
+              </div>
+            </div>
+
+            <div class="home-cards-stack">
+              <!-- 2. Card WAKTU LOKAL -->
+              <article class="glass-card home-stat-card">
+                <div class="stat-card-top">
+                  <span class="stat-card-label">WAKTU LOKAL</span>
+                  <span class="stat-icon-blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <polyline points="12 7 12 12 15.5 14" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="stat-big-value tabular-nums" id="home-clock-hms">00.00.00</div>
+                <div class="stat-sub-primary" id="home-clock-date">Memuat tanggal perangkat...</div>
+                <div class="stat-sub-meta" id="home-greeting-tz">Selamat Datang · Memuat zona waktu...</div>
+                <div class="stat-sub-meta tabular-nums" id="home-tz-compare">WIB --.-- · WITA --.-- · WIT --.--</div>
+              </article>
+
+              <!-- 3. Card BATERAI PERANGKAT -->
+              <article class="glass-card home-stat-card">
+                <div class="stat-card-top">
+                  <span class="stat-card-label">BATERAI PERANGKAT</span>
+                  <span class="stat-icon-green" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="7" width="18" height="10" rx="2.5" />
+                      <line x1="22" y1="10.5" x2="22" y2="13.5" />
+                      <path d="M11 9.5l-2 2.5h3l-2 2.5" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="stat-big-value tabular-nums" id="home-battery-pct">--%</div>
+                <div class="battery-status-line">
+                  <span class="stat-sub-primary" id="home-battery-status">Memeriksa sensor baterai...</span>
+                  <span class="battery-bolt-icon hidden" id="home-battery-bolt" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="battery-progress-track" aria-hidden="true">
+                  <div class="battery-progress-fill" id="home-battery-bar" style="width: 0%"></div>
+                </div>
+              </article>
+
+              <!-- 4. Card IP & LOKASI -->
+              <article class="glass-card home-stat-card">
+                <div class="stat-card-top">
+                  <span class="stat-card-label">IP &amp; LOKASI</span>
+                  <span class="stat-icon-blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                      <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                      <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                      <circle cx="12" cy="20" r="1" fill="currentColor" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="stat-big-value stat-ip-value tabular-nums" id="home-ip-addr">Memuat...</div>
+                <div class="stat-sub-primary" id="home-ip-loc">Mendeteksi lokasi jaringan...</div>
+                <div class="ip-footer-row">
+                  <span class="stat-sub-meta" id="home-ip-isp">ISP: -</span>
+                  <button type="button" class="mini-refresh-btn" id="refresh-ip-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="23 4 23 10 17 10" />
+                      <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                    </svg>
+                    <span>Refresh IP</span>
+                  </button>
+                </div>
+              </article>
+
+              <!-- 5. Card STATUS WEB (2x2 Mini Grid) -->
+              <article class="glass-card home-stat-card">
+                <div class="stat-card-top">
+                  <span class="stat-card-label">STATUS WEB</span>
+                  <span class="stat-icon-blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="3" width="20" height="8" rx="2" />
+                      <rect x="2" y="13" width="20" height="8" rx="2" />
+                      <circle cx="6.5" cy="7" r="1" fill="currentColor" />
+                      <circle cx="6.5" cy="17" r="1" fill="currentColor" />
+                    </svg>
+                  </span>
+                </div>
+                <div class="mini-status-grid">
+                  <div class="mini-status-cell">
+                    <span class="mini-cell-label">STATUS</span>
+                    <div class="mini-cell-value-row">
+                      <span class="live-dot online" id="web-status-dot" aria-hidden="true"></span>
+                      <strong class="mini-cell-val" id="web-status-val">ONLINE</strong>
+                    </div>
+                  </div>
+                  <div class="mini-status-cell">
+                    <span class="mini-cell-label">TOTAL TOOLS</span>
+                    <strong class="mini-cell-val tabular-nums">109 Tools</strong>
+                  </div>
+                  <div class="mini-status-cell">
+                    <span class="mini-cell-label">VERSI</span>
+                    <strong class="mini-cell-val tabular-nums">v3.0.0 REYDEV</strong>
+                  </div>
+                  <div class="mini-status-cell">
+                    <span class="mini-cell-label">UPTIME</span>
+                    <strong class="mini-cell-val tabular-nums" id="web-uptime-val">99.9%</strong>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- 6. Card BREAKING NEWS & BERITA TERKINI INDONESIA -->
+            <section class="news-block">
+              <div class="news-head-row">
+                <div class="news-head-title-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
+                    <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z" />
+                  </svg>
+                  <h2 class="news-head-title">BREAKING NEWS &amp; BERITA TERKINI INDONESIA</h2>
+                </div>
+                <span class="news-head-meta">Update Real-time</span>
+              </div>
+
+              <div class="glass-card news-card" id="home-news-card">
+                <div class="news-list" id="home-news-list">
+                  <p class="news-loading">Memuat berita terkini Indonesia...</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 7. Card MANGA MODERN DOODLE (Clean Aesthetic Milk-White Doodle Art) -->
+            <article class="doodle-card" aria-label="Ilustrasi Doodle Modern REYDEV TOOLS">
+              <div class="doodle-art-stage">
+                <svg class="doodle-illustration" viewBox="0 0 560 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi doodle karakter hoodie dan headphone dengan coretan bintang, awan, petir, dan hati">
+                  <!-- Soft cloud doodles -->
+                  <path d="M52 72c-8 0-14-5-14-12 0-6 5-11 11-12 2-8 10-13 19-12 8 1 14 7 15 15 6 1 10 6 10 11 0 6-5 10-12 10H52z" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#F2F7FF" />
+                  <path d="M446 66c-7 0-13-4-13-10 0-5 4-9 10-10 2-7 8-11 16-10 7 1 12 6 13 13 5 1 9 5 9 9 0 5-4 8-10 8h-25z" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#FFF2F7" />
+
+                  <!-- Hand-drawn doodle stars, lightning, heart, music notes, squiggles -->
+                  <path d="M118 42l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8z" stroke="#1C1C1E" stroke-width="1.8" stroke-linejoin="round" fill="#DCEBFF" />
+                  <path d="M402 44l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7z" stroke="#1C1C1E" stroke-width="1.8" stroke-linejoin="round" fill="#DCEBFF" />
+                  <path d="M148 112l-9 14h8l-4 14 13-16h-8l0-12z" stroke="#007AFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#DCEBFF" />
+                  <path d="M418 118l-8 13h7l-3 12 11-14h-7v-11z" stroke="#1C1C1E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M78 148c0-7 9-11 14-4 5-7 14-3 14 4 0 8-14 16-14 16s-14-8-14-16z" stroke="#1C1C1E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#FFE8F2" />
+                  <path d="M472 146v-22l18-4v22" stroke="#1C1C1E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="468" cy="148" r="4" stroke="#1C1C1E" stroke-width="1.8" fill="#DCEBFF" />
+                  <circle cx="486" cy="144" r="4" stroke="#1C1C1E" stroke-width="1.8" fill="#DCEBFF" />
+                  <path d="M42 184c14-8 26 8 40 0s26 8 40 0" stroke="#1C1C1E" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 4" />
+                  <path d="M432 182c12-7 22 7 34 0s22 7 34 0" stroke="#007AFF" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="164" cy="64" r="4" stroke="#1C1C1E" stroke-width="1.8" />
+                  <circle cx="386" cy="84" r="3.5" stroke="#007AFF" stroke-width="1.8" />
+
+                  <!-- Minimal Anime Boy in Hoodie + Headphones (Modern Line Art Doodle) -->
+                  <!-- Hoodie shoulders -->
+                  <path d="M206 208c6-38 28-58 74-58s68 20 74 58" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" fill="#F2F4F8" />
+                  <!-- Hoodie collar & drawstrings -->
+                  <path d="M236 154c12 16 30 22 44 22s32-6 44-22" stroke="#1C1C1E" stroke-width="2.4" stroke-linecap="round" fill="#FFFFFF" />
+                  <path d="M266 174v26M294 174v24" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="266" cy="201" r="2.5" fill="#007AFF" />
+                  <circle cx="294" cy="199" r="2.5" fill="#007AFF" />
+                  <!-- Headphone band -->
+                  <path d="M226 106c0-32 24-56 54-56s54 24 54 56" stroke="#1C1C1E" stroke-width="4" stroke-linecap="round" />
+                  <path d="M234 94c4-24 22-40 46-40s42 16 46 40" stroke="#007AFF" stroke-width="1.8" stroke-linecap="round" />
+                  <!-- Head & messy doodle hair -->
+                  <path d="M240 100c0 28 16 48 40 48s40-20 40-48c0-24-18-38-40-38s-40 14-40 38z" stroke="#1C1C1E" stroke-width="2.5" fill="#FFFFFF" />
+                  <!-- Hair bangs -->
+                  <path d="M238 98c4-22 20-38 42-38 22 0 38 16 42 38l-10-12-10 14-12-16-12 15-10-13-14 14-6-2z" stroke="#1C1C1E" stroke-width="2.3" stroke-linejoin="round" fill="#F2F4F8" />
+                  <!-- Left & right headphone earcups -->
+                  <rect x="218" y="96" width="18" height="32" rx="9" stroke="#1C1C1E" stroke-width="2.5" fill="#DCEBFF" />
+                  <rect x="324" y="96" width="18" height="32" rx="9" stroke="#1C1C1E" stroke-width="2.5" fill="#DCEBFF" />
+                  <!-- Cute minimal eyes & calm smile -->
+                  <circle cx="264" cy="115" r="3" fill="#1C1C1E" />
+                  <circle cx="296" cy="115" r="3" fill="#1C1C1E" />
+                  <ellipse cx="256" cy="123" rx="4.5" ry="2.2" fill="#FFD6E7" />
+                  <ellipse cx="304" cy="123" rx="4.5" ry="2.2" fill="#FFD6E7" />
+                  <path d="M274 128c4 4 8 4 12 0" stroke="#1C1C1E" stroke-width="2.1" stroke-linecap="round" />
+                  <!-- Tiny doodle crown / lightning spark above head -->
+                  <path d="M273 36l7-10 7 10" stroke="#007AFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="280" cy="20" r="2.5" fill="#007AFF" />
+                </svg>
+              </div>
+              <div class="doodle-card-footer">
+                <span class="doodle-brand-manga">REYDEV TOOLS</span>
+                <span class="doodle-caption-sub">109 Utilities · Manga Doodle Edition</span>
+              </div>
+            </article>
+          </section>
+
+          <!-- ===============================================================
+               2. HALAMAN TOOLS (109 FITUR, SEARCH, HOTBAR, 6 KATEGORI)
+               =============================================================== -->
+          <section id="view-tools" class="view-section hidden">
+            <div class="glass-card tools-intro-card">
+              <h1 class="tools-hero-title">Kumpulan alat kreatif &amp; utilitas harian dalam satu panel.</h1>
+              <p class="tools-hero-desc">
+                Pilih generator gambar, downloader media, pencarian, info berita, baca komik, atau buka
+                <button type="button" class="inline-link-btn" data-nav="ai">AI Chat</button>
+                tanpa batas.
+              </p>
+
+              <div class="tools-search-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input
+                  type="search"
+                  id="tools-search-input"
+                  class="tools-search-input"
+                  placeholder="Cari fitur: TikTok, YouTube, Brat, Stalker..."
+                  autocomplete="off"
+                />
+                <button type="button" class="clear-search-btn hidden" id="clear-search-btn" aria-label="Hapus pencarian">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hotbar / Pintasan Horizontal Scroll Pill -->
+            <div class="hotbar-strip">
+              <span class="hotbar-strip-label">Pintasan</span>
+              <div class="hotbar-scroll" id="hotbar-list"></div>
+            </div>
+
+            <!-- Horizontal Scroll Category Filter Pills + Collection Tabs -->
+            <div class="category-scroll-wrap">
+              <div class="category-pills" id="category-pills" role="tablist" aria-label="Filter kategori tools"></div>
+            </div>
+
+            <div class="tools-count-bar">
+              <span id="tools-grid-title">Semua Fitur</span>
+              <span class="tabular-nums" id="tools-grid-count">109 tools</span>
+            </div>
+
+            <!-- Skeleton Shimmer Loading -->
+            <div class="tools-grid hidden" id="tools-skeleton">
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+            </div>
+
+            <!-- 2-Column Mobile / 4-Column Desktop Grid -->
+            <div class="tools-grid" id="tools-grid"></div>
+
+            <div class="glass-card empty-state hidden" id="tools-empty-state">
+              <h3>Fitur tidak ditemukan</h3>
+              <p>Coba kata kunci lain atau pilih kategori Semua 109.</p>
+              <button type="button" class="btn btn-blue" id="reset-filter-btn">Reset Filter</button>
+            </div>
+          </section>
+
+          <!-- ===============================================================
+               3. FAVORIT / RIWAYAT VIEW
+               =============================================================== -->
+          <section id="view-collection" class="view-section hidden">
+            <div class="glass-card collection-head-card">
+              <div>
+                <h1 class="collection-title" id="collection-title">Tools Favorit</h1>
+                <p class="collection-desc" id="collection-subtitle">Daftar fitur yang Anda tandai.</p>
+              </div>
+              <div class="collection-actions">
+                <button type="button" class="btn btn-glass hidden" id="clear-collection-btn">Hapus Riwayat</button>
+                <button type="button" class="btn btn-blue" data-nav="tools">Lihat 109 Tools</button>
+              </div>
+            </div>
+            <div class="tools-grid" id="collection-grid"></div>
+            <div class="glass-card empty-state hidden" id="collection-empty">
+              <h3 id="collection-empty-title">Belum ada item</h3>
+              <p id="collection-empty-desc">Klik ikon bintang pada kartu fitur untuk menyimpannya di sini.</p>
+              <button type="button" class="btn btn-blue" data-nav="tools">Buka Halaman Tools</button>
+            </div>
+          </section>
+
+          <!-- ===============================================================
+               4. ACTIVE TOOL WORKSPACE VIEW
+               =============================================================== -->
+          <section id="view-tool" class="view-section hidden">
+            <div class="glass-card tool-workspace-header">
+              <div class="tool-ws-left">
+                <button type="button" class="btn btn-glass" id="tool-back-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12" />
+                    <polyline points="12 19 5 12 12 5" />
+                  </svg>
+                  <span>Kembali</span>
+                </button>
+                <div class="tool-ws-title-group">
+                  <span class="tool-ws-num tabular-nums" id="active-tool-num">#01</span>
+                  <h1 class="tool-ws-name" id="active-tool-name">Tool Name</h1>
+                  <span class="tool-ws-cat" id="active-tool-cat">Generator</span>
+                </div>
+              </div>
+              <div class="tool-ws-actions">
+                <button type="button" class="circle-btn" id="active-tool-pin-btn" title="Pin ke Pintasan" aria-label="Pin ke Pintasan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 17v5" />
+                    <path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z" />
+                  </svg>
+                </button>
+                <button type="button" class="circle-btn" id="active-tool-fav-btn" title="Favorit" aria-label="Favorit">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg>
+                </button>
+                <button type="button" class="circle-btn" id="active-tool-share-btn" title="Bagikan Tool" aria-label="Bagikan Tool">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="5" r="3" />
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="19" r="3" />
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="glass-card tool-workspace-body" id="tool-workspace"></div>
+
+            <div class="related-block">
+              <h2 class="related-title">Fitur Terkait</h2>
+              <div class="tools-grid" id="related-tools-grid"></div>
+            </div>
+          </section>
+
+          <!-- ===============================================================
+               5. AI CHAT (CHATGPT / CLAUDE / GROK STYLE + 6 MODELS + ALL FILES)
+               =============================================================== -->
+          <section id="view-ai" class="view-section hidden">
+            <div class="ai-shell" id="ai-drop-container">
+              <!-- AI Top Bar Matching Reference -->
+              <div class="ai-topbar">
+                <div class="ai-topbar-left">
+                  <button type="button" class="circle-btn" id="ai-menu-btn" aria-label="Buka Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="4" y1="7" x2="20" y2="7" />
+                      <line x1="4" y1="12" x2="20" y2="12" />
+                      <line x1="4" y1="17" x2="20" y2="17" />
+                    </svg>
+                  </button>
+                  <div class="ai-model-pill">
+                    <button type="button" class="ai-back-btn" id="ai-back-btn" aria-label="Kembali">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12" />
+                        <polyline points="12 19 5 12 12 5" />
+                      </svg>
+                    </button>
+                    <button type="button" id="ai-model-btn" class="ai-model-btn" aria-haspopup="dialog" aria-label="Pilih Model AI">
+                      <span id="ai-model-label">Auto (REYDEV AI)</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ai-topbar-right">
+                  <button type="button" class="circle-btn" id="ai-term-btn" title="Terminal" aria-label="Buka Terminal" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="4 17 10 11 4 5" />
+                      <line x1="12" y1="19" x2="20" y2="19" />
+                    </svg>
+                  </button>
+                  <button type="button" class="circle-btn" id="ai-tts-btn" title="Bacakan Jawaban AI" aria-label="Suara AI">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                      <line x1="23" y1="9" x2="17" y2="15" />
+                      <line x1="17" y1="9" x2="23" y2="15" />
+                    </svg>
+                  </button>
+                  <button type="button" class="circle-btn" id="ai-history-btn" title="Riwayat Chat" aria-label="Riwayat Chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <polyline points="12 7 12 12 15 15" />
+                    </svg>
+                  </button>
+                  <button type="button" class="circle-btn circle-btn-blue" id="ai-new-chat-btn" title="Chat Baru" aria-label="Chat Baru">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="12" y1="5" x2="12" y2="19" />
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Collapsible Chat History Drawer -->
+              <div class="glass-card ai-history-drawer hidden" id="ai-history-drawer">
+                <div class="ai-history-head">
+                  <span>Riwayat Percakapan</span>
+                  <button type="button" class="mini-refresh-btn" id="ai-history-close">Tutup</button>
+                </div>
+                <div class="ai-session-list" id="ai-session-list"></div>
+              </div>
+
+              <!-- Drag & Drop Overlay -->
+              <div class="ai-drop-overlay hidden" id="ai-drop-overlay">
+                <span>Lepaskan file apa saja di sini</span>
+              </div>
+
+              <!-- AI Scrollable Body (Empty Hero OR Messages Thread) -->
+              <div class="ai-body-scroll" id="ai-body-scroll">
+                <div class="ai-empty-hero" id="ai-empty-hero">
+                  <!-- Cute Doodle Cat-Bot SVG -->
+                  <div class="ai-cat-mascot" aria-hidden="true">
+                    <svg viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M14 19L19 7l9 8h8l9-8 5 12c4 3 6 8 6 14 0 11-10 18-24 18S8 44 8 33c0-6 2-11 6-14z" fill="#DCEBFF" stroke="#1C1C1E" stroke-width="2.6" stroke-linejoin="round" />
+                      <rect x="16" y="21" width="32" height="22" rx="10" fill="#EEF6FF" stroke="#1C1C1E" stroke-width="2.2" />
+                      <circle cx="25" cy="31" r="2.5" fill="#1C1C1E" />
+                      <circle cx="39" cy="31" r="2.5" fill="#1C1C1E" />
+                      <ellipse cx="21" cy="35" rx="3" ry="1.6" fill="#9BC9FF" />
+                      <ellipse cx="43" cy="35" rx="3" ry="1.6" fill="#9BC9FF" />
+                      <path d="M29 36c2 2.5 4 2.5 6 0" stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <h1 class="ai-hero-title">Mau bahas apa hari ini?</h1>
+                  <p class="ai-hero-subtitle">
+                    Kirim teks, bicara lewat mikrofon, atau lampirkan foto, video, audio, PDF, ZIP, HTML, kode, dan file lainnya.
+                  </p>
+
+                  <div class="ai-suggestions-list" id="ai-suggestions-list">
+                    <button type="button" class="ai-suggestion-pill" data-ai-prompt="Apa itu Axios dan kapan sebaiknya dipakai?">
+                      Apa itu Axios dan kapan sebaiknya dipakai?
+                    </button>
+                    <button type="button" class="ai-suggestion-pill" data-ai-prompt="Analisis foto atau dokumen yang aku kirim">
+                      Analisis foto atau dokumen yang aku kirim
+                    </button>
+                    <button type="button" class="ai-suggestion-pill" data-ai-prompt="Buatkan ide caption singkat bertema anime yang santai">
+                      Buatkan ide caption singkat bertema anime yang santai
+                    </button>
+                    <button type="button" class="ai-suggestion-pill" data-ai-prompt="Jelaskan perbedaan async/await dan Promise di JavaScript">
+                      Jelaskan perbedaan async/await dan Promise di JavaScript
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ai-messages-thread hidden" id="ai-messages-thread"></div>
+              </div>
+
+              <!-- Dock: terminal + composer, stuck to the bottom together -->
+              <div class="ai-dock">
+              <!-- Terminal -->
+              <section class="ai-terminal hidden" id="ai-terminal" aria-label="Terminal">
+                <div class="ai-term-head">
+                  <span class="ai-term-title">REY-TERM</span>
+                  <span class="ai-term-hint">ketik <b>help</b></span>
+                  <button type="button" class="ai-term-x" id="ai-term-clear">Bersihkan</button>
+                  <button type="button" class="ai-term-x" id="ai-term-close" aria-label="Tutup terminal">Tutup</button>
+                </div>
+                <div class="ai-term-out" id="ai-term-out" role="log" aria-live="polite"></div>
+                <form class="ai-term-form" id="ai-term-form" autocomplete="off">
+                  <label class="ai-term-prompt" for="ai-term-in">rey@ai:~$</label>
+                  <input type="text" id="ai-term-in" class="ai-term-in" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Perintah terminal" />
+                </form>
+              </section>
+
+              <!-- Bottom Floating Pill Composer -->
+              <form class="ai-composer-bar" id="ai-input-form">
+                <div class="ai-pending-files hidden" id="ai-pending-files"></div>
+                <div class="ai-composer-controls">
+                  <input type="file" id="ai-file-input" multiple accept="*/*" class="hidden" />
+                  <button type="button" class="circle-btn ai-tool-circle" id="ai-attach-btn" title="Lampirkan File Apa Saja" aria-label="Lampirkan file">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+                    </svg>
+                  </button>
+                  <button type="button" class="circle-btn ai-tool-circle" id="ai-mic-btn" title="Dikte Suara" aria-label="Dikte suara">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                      <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                      <line x1="12" y1="19" x2="12" y2="23" />
+                      <line x1="8" y1="23" x2="16" y2="23" />
+                    </svg>
+                  </button>
+                  <div class="ai-input-pill">
+                    <textarea
+                      id="ai-input"
+                      class="ai-textarea"
+                      rows="1"
+                      placeholder="Ketik pesan..."
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="circle-btn circle-btn-blue ai-send-circle" id="ai-send-btn" aria-label="Kirim pesan">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="22" y1="2" x2="11" y2="13" />
+                      <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="site-footer" id="site-footer">
+          <span>REYDEV TOOLS</span>
+          <span aria-hidden="true">·</span>
+          <span>109 Fitur Web</span>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Floating Liquid Glass Bottom Nav (Mobile: Dashboard, Tools, AI Chat) -->
+    <nav class="mobile-bottom-nav glass-surface" id="mobile-bottom-nav" aria-label="Navigasi Bawah">
+      <button type="button" class="bottom-nav-pill active" data-nav="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 20 9 4 6 12 2 12" />
+        </svg>
+        <span>Dashboard</span>
+      </button>
+      <button type="button" class="bottom-nav-pill" data-nav="tools">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.8" />
+          <rect x="14" y="3" width="7" height="7" rx="1.8" />
+          <rect x="3" y="14" width="7" height="7" rx="1.8" />
+          <rect x="14" y="14" width="7" height="7" rx="1.8" />
+        </svg>
+        <span>Tools</span>
+      </button>
+      <button type="button" class="bottom-nav-pill" data-nav="ai">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="8" width="16" height="12" rx="4" />
+          <path d="M12 4v4" />
+          <circle cx="9.5" cy="14" r="1" />
+          <circle cx="14.5" cy="14" r="1" />
+          <path d="M2 14h2M20 14h2" />
+        </svg>
+        <span>AI Chat</span>
+      </button>
+    </nav>
+
+    <!-- Pengaturan UI Modal -->
+    <div class="modal-backdrop hidden" id="settings-backdrop" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="glass-card settings-modal">
+        <div class="modal-header">
+          <h2 id="settings-title" class="modal-title">Pengaturan UI REYDEV TOOLS</h2>
+          <button type="button" class="circle-btn" id="settings-close-btn" aria-label="Tutup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="settings-body">
+          <div class="setting-row">
+            <div>
+              <h3 class="setting-label">Gaya Panel</h3>
+              <p class="setting-desc">Manga tebal, garis tipis, atau polos.</p>
+            </div>
+            <div class="segmented-control">
+              <button type="button" class="seg-btn active" data-blur-set="glass">Manga</button>
+              <button type="button" class="seg-btn" data-blur-set="clear">Tipis</button>
+              <button type="button" class="seg-btn" data-blur-set="solid">Polos</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <h3 class="setting-label">Mode Tampilan</h3>
+              <p class="setting-desc">Kertas Terang atau Mode Gelap.</p>
+            </div>
+            <div class="segmented-control">
+              <button type="button" class="seg-btn active" data-theme-set="light">Terang</button>
+              <button type="button" class="seg-btn" data-theme-set="dark">Gelap</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <h3 class="setting-label">Ukuran Teks</h3>
+              <p class="setting-desc">Sesuaikan kenyamanan baca.</p>
+            </div>
+            <div class="segmented-control">
+              <button type="button" class="seg-btn" data-font-set="small">Kecil</button>
+              <button type="button" class="seg-btn active" data-font-set="normal">Normal</button>
+              <button type="button" class="seg-btn" data-font-set="large">Besar</button>
+              <button type="button" class="seg-btn" data-font-set="xlarge">Ekstra</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <h3 class="setting-label">Suara AI</h3>
+              <p class="setting-desc">Warna suara Alya. Mood-nya berubah tiap hari dan ikut cara kamu memperlakukannya.</p>
+            </div>
+            <div class="segmented-control">
+              <button type="button" class="seg-btn active" data-voice-set="ceria">Ceria</button>
+              <button type="button" class="seg-btn" data-voice-set="lembut">Lembut</button>
+              <button type="button" class="seg-btn" data-voice-set="dewasa">Dewasa</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div>
+              <h3 class="setting-label">Akses Cepat Koleksi</h3>
+              <p class="setting-desc">Buka daftar tools favorit atau riwayat.</p>
+            </div>
+            <div class="segmented-control">
+              <button type="button" class="seg-btn" data-nav="favorites">Favorit</button>
+              <button type="button" class="seg-btn" data-nav="history">Riwayat</button>
+            </div>
+          </div>
+
+          <div class="setting-row hidden" id="pwa-install-row">
+            <div>
+              <h3 class="setting-label">Install Aplikasi (PWA)</h3>
+              <p class="setting-desc" id="pwa-install-desc">Pasang REYDEV TOOLS ke layar utama HP atau desktop.</p>
+            </div>
+            <button type="button" class="btn btn-blue" id="pwa-install-btn">Install App</button>
+          </div>
+
+          <div class="setting-row setting-danger">
+            <div>
+              <h3 class="setting-label">Reset Data Lokal</h3>
+              <p class="setting-desc">Hapus favorit, riwayat, pintasan, dan chat AI tersimpan.</p>
+            </div>
+            <button type="button" class="btn btn-danger" id="reset-all-data-btn">Reset Semua</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Command Palette (Ctrl+K) -->
+    <div class="modal-backdrop hidden" id="cmd-backdrop" role="dialog" aria-modal="true" aria-labelledby="cmd-input">
+      <div class="glass-card cmd-palette">
+        <div class="cmd-search-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" id="cmd-input" class="cmd-input" placeholder="Cari cepat 109 fitur REYDEV TOOLS..." autocomplete="off" />
+          <kbd class="cmd-esc">ESC</kbd>
+        </div>
+        <div class="cmd-results" id="cmd-results"></div>
+      </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div class="modal-backdrop hidden" id="share-backdrop" role="dialog" aria-modal="true" aria-labelledby="share-title">
+      <div class="glass-card settings-modal share-modal">
+        <div class="modal-header">
+          <h2 id="share-title" class="modal-title">Bagikan Fitur</h2>
+          <button type="button" class="circle-btn" id="share-close-btn" aria-label="Tutup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="share-actions-grid">
+          <a href="#" id="share-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-glass">WhatsApp</a>
+          <a href="#" id="share-tg-link" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Telegram</a>
+          <button type="button" id="share-copy-btn" class="btn btn-blue">Salin Tautan</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hotbar Context Menu -->
+    <div class="glass-card context-menu hidden" id="hotbar-context-menu" role="menu">
+      <button type="button" class="ctx-item" id="ctx-open-tool">Buka Fitur</button>
+      <button type="button" class="ctx-item ctx-danger" id="ctx-unpin-tool">Hapus dari Pintasan</button>
+    </div>
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div class="mobile-backdrop hidden" id="mobile-backdrop"></div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+  
+    <script>
+      window.__reydevAssets = {
+        mascot: "/reydev/mascot.png"
+      };
+    </script>
+    <script src="/reydev/script.js?v=15"></script>
+    <script>
+      if (typeof window.__reydevInit === "function") {
+        window.__reydevInit();
+      }
+    </script>
+  </body>
+</html>
